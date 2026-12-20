@@ -24,7 +24,7 @@ Rackula is a lightweight, FOSS, web-based rack layout designer for homelabbers. 
 - Self-hostable: deployable on your own infrastructure
 - Community-driven: built by homelabbers, for homelabbers
 
-The versioning policy (CalVer for the app, SemVer for any published packages) lives in [CLAUDE.md](../../CLAUDE.md#versioning-policy) and the [CalVer decision record](../superpowers/specs/2026-05-29-versioning-policy-calver-design.md).
+The versioning policy (CalVer for the app, SemVer for any published packages) lives in [AGENTS.md](../../AGENTS.md#git-and-release) and the [CalVer decision record](../superpowers/specs/2026-05-29-versioning-policy-calver-design.md).
 
 ---
 
