@@ -4,7 +4,7 @@ Work on a task branch. Keep changes focused. Prefer existing files and avoid new
 
 ## Development
 
-- Start with [architecture](docs/ARCHITECTURE.md) for service boundaries and [the specification](docs/reference/SPEC.md) for the mounting model. Rack rails use whole-U positions. Put sub-U devices in containers.
+- Start with [architecture](docs/ARCHITECTURE.md) for service boundaries and [the specification](docs/reference/SPEC.md) for the mounting model. Use carriers for sub-U devices except native half-U rail accessories in 10-inch RackMate racks.
 - Use Svelte 5 runes, strict TypeScript, design tokens and existing bits-ui wrappers. Check component docs for changed APIs and use the Svelte autofixer when available. Keep debug logging under the relevant rackula namespace.
 - Keep tracked code and tests within 1,000 lines per file. Split by responsibility. Delete unused code. Keep working migrations and their coverage.
 - Use plain ASCII punctuation in user-facing copy, no emoji in documentation or headings, and no bold in lists. Avoid unrelated comments and formatting.
@@ -18,7 +18,7 @@ Run `npm run check:file-lengths`, `npm run lint` and `npm run test:run`. Use `np
 
 ## Git and release
 
-Use fix/ or feat/ issue branches and conventional type-prefixed commits. Include Co-Authored-By for AI assistance. Use the changelog and `scripts/next-version.sh` for vYY.M.MICRO releases. Increment the counter within the current month or reset to zero in a new month. Confirm the changelog and version before release. Check the fork's actual workflows. Do not wait for path-filtered deployments after documentation-only pushes.
+Use fix/ or feat/ issue branches and conventional type-prefixed commits. Include Co-Authored-By for AI assistance. Use the changelog and `scripts/next-version.sh` for vYY.M.MICRO app releases. Use SemVer independently for published packages. Increment the counter within the current month or reset to zero in a new month. Confirm the changelog and version before release. Check the fork's actual workflows. Do not wait for path-filtered deployments after documentation-only pushes.
 
 ## Review and Merge Gate
 
