@@ -33,7 +33,7 @@ Homelabbers planning rack layouts. Desktop browser users for creation/editing, m
 | ------------------ | --------------------------------------- |
 | Production         | https://count.racku.la/                 |
 | Dev                | https://d.racku.la/                     |
-| Fork Repository    | https://github.com/MrSandman03/Rackula  |
+| Fork Repository    | https://github.com/03-Labs/Rackula      |
 | Upstream Reference | https://github.com/RackulaLives/Rackula |
 
 ---
